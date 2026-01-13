@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+pip-selfcheck.json
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+.cache
+.pytest_cache/
+.coverage
+coverage.xml
+nosetests.xml
+
+# Jupyter
+.ipynb_checkpoints
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+yarn-error.log*
+
+# Uploaded files, temporary and data artifacts
+uploads/
+tmp/
+*.tmp
+
+# Optional: models and large data
+# Uncomment to ignore model or dataset artifacts if you don't want them in git
+# model.joblib
+# clean_GSE64456.csv
+# Dataset CSVs
+# *.csv
+
+# Byte-compiled / cache
+__pycache__/
+
+processed_data.csv
+clean_GSE64456.csv
+GSE64456_series_matrix.txt
+*.csv
+*.txt
